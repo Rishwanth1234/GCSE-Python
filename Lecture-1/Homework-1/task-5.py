@@ -1,0 +1,5 @@
+title = input("Title: ")
+author = input("Author: ")
+print("=== Library Book ===")
+print(f"Title: {title}")
+print(f"Author: {author}")
