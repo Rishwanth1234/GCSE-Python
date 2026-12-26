@@ -1,0 +1,55 @@
+import random 
+
+ROCK = 1 
+PAPER = 2 
+SCISSORS = 3 
+
+program_cn = random.randint(1,3)
+
+print("""Options: 
+1. Rock 
+2. Paper 
+3. Scissors""")
+user_cn = int(input("Enter your choice: "))
+
+program_choice = None 
+user_choice = None 
+
+if program_cn == ROCK: 
+    program_choice = "ROCK"
+elif program_cn == PAPER: 
+    program_choice = "PAPER"
+elif program_cn == SCISSORS: 
+    program_choice = "SCISSORS"
+
+if user_cn == ROCK: 
+    user_choice = "ROCK"
+elif user_cn == PAPER: 
+    user_choice = "PAPER"
+elif user_cn == SCISSORS: 
+    user_choice = "SCISSORS"
+else: 
+    print("Invalid choice. Going with ROCK..")
+    user_choice = "ROCK"
+    user_cn = ROCK 
+
+print(f"Program Choice: {program_choice}")
+print(f"User Chocie: {user_choice}")
+
+if program_cn == user_cn:
+    print("It's a draw..")
+elif program_cn == ROCK: 
+    if user_cn == PAPER: 
+        print("User WON!")
+    elif user_cn == SCISSORS: 
+        print("Program WON!")
+elif program_cn == PAPER: 
+    if user_cn == ROCK: 
+        print("Program WON!")
+    elif user_cn == SCISSORS: 
+        print("User WON!")
+elif program_cn == SCISSORS: 
+    if user_cn == PAPER: 
+        print("Program WON!")
+    elif user_cn == ROCK: 
+        print("User WON!")
