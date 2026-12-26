@@ -12,8 +12,9 @@ username = input("Username: ")
 password = input("Password: ")
 
 if username == "rishi" and password == "level4":
-    print("Access granted")
-elif username == "rishi":
-    print("Wrong password")
+    print("Access granted") 
+elif username == "rishi" and password != "level4":
+    print("Wrong password") 
 else:
     print("Unknown user")
+   

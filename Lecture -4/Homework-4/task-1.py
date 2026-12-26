@@ -7,11 +7,14 @@
 # sample output:refused
 # You cannot ride.
 
+#input height from user
 height = int(input("Enter height in cm:"))
+#input age from user
 age = int(input("Enter age:" ))
-
-if height < 120 and age < 10:
+#height atleast 120 and an age of at least 10 required for a ride
+if height < 120 or age < 10:
      print ("You cannot ride")
 else :
      print ("You can ride")
+
 
