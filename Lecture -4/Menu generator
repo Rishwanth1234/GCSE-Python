@@ -1,0 +1,82 @@
+import random
+#Write a program where store 5 different breakfasts as constants assign them numerical value from 1 to 5, 
+#do the same thing with 5 lunch items and 5 dinner items 
+
+# Genereate three random numbers between 1 to 5 
+# 1 . is for breakfast 
+# 2. is for lunch 
+# 3. is for dinner 
+
+# check this three numbers and print a menu which has break fast , lunch and dinner 
+
+# sample output: 
+# Today's Menu: 
+# Breakfast: Oats 
+# Lunch: Salad 
+# Dinner: Noodles 
+#Breakfast items:
+FULL_ENGLISH_BREAKFAST= 1
+EGGS_BENEDICT = 2
+PANCAKES = 3
+FRENCH_TOAST = 4
+OMELETTE = 5
+#Lunch items:
+CHICKEN_CEASAR_SALAD = 1
+CLUB_SANDWICH = 2
+CHEESEBURGER = 3
+MARGHERITA_PIZZA= 4
+FISH_CHIPS =  5
+#Dinner items:
+BEEF_WELLINGTON = 1
+SPEGETTI_BOLONAGSE = 2
+GRILLED_SALMON = 3
+ROAST_CHICKEN= 4
+LAMP_CHOPS =  5
+
+Breakfast_menu = random.randint(1,5)
+Lunch_menu = random.randint(1,5)
+Dinner_menu = random.randint(1,5)
+
+print ("Today's Menu: ")
+
+if Breakfast_menu == FULL_ENGLISH_BREAKFAST:
+    print(f"Breakfast: FULL ENGLISH BREAKFAST")
+elif Breakfast_menu == EGGS_BENEDICT:
+    print(f"Breakfast: EGGS BENEDICT")
+elif Breakfast_menu == PANCAKES:
+    print(f"Breakfast: PANCAKES")
+elif Breakfast_menu == FRENCH_TOAST:
+    print(f"Breakfast: FRENCH_TOAST")
+elif Breakfast_menu == OMELETTE:
+    print(f"Breakfast: OMELETTE")
+
+if Lunch_menu == CHICKEN_CEASAR_SALAD:
+    print (f"Lunch: CHICKEN CEASAR SALAD ")
+elif Lunch_menu == CLUB_SANDWICH:
+    print (f"Lunch: CLUB SANDWICH ")
+elif Lunch_menu == CHEESEBURGER:
+    print (f"Lunch:CHEESEBURGER ")
+elif Lunch_menu == MARGHERITA_PIZZA:
+    print (f"Lunch:MARGHERITA PIZZA ")
+elif Lunch_menu == FISH_CHIPS:
+    print (f"Lunch: FISH & CHIPS  ")
+
+if Dinner_menu  == BEEF_WELLINGTON:
+    print (f"Dinner: BEEF_WELLINGTON ")
+elif Dinner_menu  == SPEGETTI_BOLONAGSE:
+    print (f"Dinner: SPEGETTI_BOLONAGSE")
+elif Dinner_menu  ==GRILLED_SALMON :
+    print (f"Dinner: GRILLED_SALMON")
+elif Dinner_menu  == ROAST_CHICKEN:
+    print (f"Dinner: ROAST_CHICKEN")
+elif Dinner_menu  == LAMP_CHOPS:
+    print (f"Dinner:LAMP_CHOPS ")
+
+
+
+
+
+
+
+
+
