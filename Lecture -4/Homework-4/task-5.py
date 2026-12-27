@@ -2,7 +2,7 @@
 
 # Fire beats Grass, Water beats Fire, and Grass beats Water.
 
-# Your program must:
+## Your program must:
 # 1. Create constants FIRE = 1, WATER = 2 and GRASS = 3
 # 2. Let the computer choose an element at random
 # 3. Output the menu shown in the sample runs
