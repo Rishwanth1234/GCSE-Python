@@ -10,4 +10,4 @@ name = input("Enter your name: ")
 print("First letter:", name[0])
 
 # Output the last letter
-print("Last letter:", name[-1])
+print("Last letter:", name[len(name)-1])

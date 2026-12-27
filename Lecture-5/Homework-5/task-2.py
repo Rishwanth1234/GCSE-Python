@@ -11,7 +11,7 @@
 # Enter age: 12
 # Wristband: yellow
 # Ask the user to enter their age
-age = int(input("Enter age: "))
+age = int(input("Enter age : "))
 
 # Use a short-hand if-else statement
 colour = "green" if age >= 15 else "yellow"
