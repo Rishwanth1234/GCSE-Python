@@ -40,9 +40,9 @@ for character in phrase:
         case 'n': 
                 morse += "–·"
         case 'o': 
-                morse += "–––"
+                morse += ""
         case 'p': 
-                morse += "·––·"
+                morse += "–––"
         case 'q': 
             morse += "––·–"
         case 'r': 
