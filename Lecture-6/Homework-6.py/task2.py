@@ -11,3 +11,4 @@ if username.isalnum():
 else:
     # Display an error message if invalid characters are found
     print("Username rejected: letters and numbers only")
+
